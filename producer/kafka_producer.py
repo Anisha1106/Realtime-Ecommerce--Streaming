@@ -11,13 +11,8 @@ from confluent_kafka import Producer
 # Load credentials
 load_dotenv()
 
-# Kafka configuration
 config = {
-    "bootstrap.servers": os.getenv("KAFKA_BOOTSTRAP_SERVERS"),
-    "security.protocol": "SASL_SSL",
-    "sasl.mechanisms": "PLAIN",
-    "sasl.username": os.getenv("KAFKA_API_KEY"),
-    "sasl.password": os.getenv("KAFKA_API_SECRET")
+    "bootstrap.servers": "localhost:19092"
 }
 
 topic = os.getenv("KAFKA_TOPIC")
